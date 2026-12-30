@@ -1,0 +1,8 @@
+{
+  "name": "Finer Detours",
+  "description": "Finer Detours helps Indian travellers plan smarter, better-value trips. Browse Wednesday and Saturday deals, destination guides, and message us on WhatsApp to start.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
